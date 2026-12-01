@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "googleFontsCommit": "6c1dbe27dcf7d817d4b62cec033ba77fa8e2a5ec",
+  "googleFontsCommit": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
   "families": {
     "adventpro": {
       "name": "Advent Pro",
@@ -334,9 +334,9 @@
     "commissioner": {
       "name": "Commissioner",
       "status": "convert",
-      "inputHash": "907b1567409f11357251a3abf66f8cfdbbb723b25b4bf639e70d9fb908bf700b",
+      "inputHash": "43b791b6b48886327a15fd3fc1c22e96b211a59ea56d0d90706c37e3fe259c1b",
       "slug": "commissioner",
-      "commit": "2eb0b48d5f760f62e286216f0859a8c540dbc1bd"
+      "commit": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
     },
     "cormorant": {
       "name": "Cormorant",
@@ -587,9 +587,9 @@
     "golostext": {
       "name": "Golos Text",
       "status": "no_bgr",
-      "inputHash": "1f701c9f88df1fef2c5e6ce9905ba996f18fd775d6db60050b0abb7fee54bccc",
+      "inputHash": "897e0694cee3ff0ac3289e488517cdb8bb45bf7386fc98371a7c81fab2a4fcd5",
       "slug": "golos-text",
-      "commit": "2eb0b48d5f760f62e286216f0859a8c540dbc1bd"
+      "commit": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
     },
     "googlesans": {
       "name": "Google Sans",
@@ -867,9 +867,9 @@
     "lineseedjp": {
       "name": "LINE Seed JP",
       "status": "no_bgr",
-      "inputHash": "9ef7d100d0206d7f5f8327c22255e9b88e5bf73c75636702d77b83c87c1eca99",
+      "inputHash": "aab33039b18a8f147e66000413a806970428f54d9cd4803f61a903019ae235f0",
       "slug": "line-seed-jp",
-      "commit": "2eb0b48d5f760f62e286216f0859a8c540dbc1bd"
+      "commit": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
     },
     "liter": {
       "name": "Liter",
@@ -1007,9 +1007,9 @@
     "mplusrounded1c": {
       "name": "M PLUS Rounded 1c",
       "status": "no_bgr",
-      "inputHash": "2f622f5c34ebabdf4acda26f4ceb8c5c5d02bdbede6bdaab12acd54a0cfbefab",
+      "inputHash": "dad18e1243d51c1f0ddf779c1aeb1738e0ab9b32fc98ddffb92c0f9f7c2a430d",
       "slug": "m-plus-rounded-1c",
-      "commit": "2eb0b48d5f760f62e286216f0859a8c540dbc1bd"
+      "commit": "3be84ecb1cb6f259e6766badc72d86fcb28f5232"
     },
     "mulish": {
       "name": "Mulish",

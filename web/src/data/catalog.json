@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "mock": false,
-  "googleFontsCommit": "6c1dbe27dcf7d817d4b62cec033ba77fa8e2a5ec",
+  "googleFontsCommit": "3be84ecb1cb6f259e6766badc72d86fcb28f5232",
   "fonts": [
     {
       "slug": "akt",
@@ -446,7 +446,7 @@
       "designer": "Kostas Bartsokas",
       "license": "OFL-1.1",
       "licenseUrl": "https://openfontlicense.org/open-font-license-official-text/",
-      "source": "https://github.com/m4rc1e/Commissioner",
+      "source": "https://github.com/kosbarts/Commissioner",
       "googleFontsUrl": "https://fonts.google.com/specimen/Commissioner",
       "reservedNames": [],
       "styles": [
@@ -479,10 +479,10 @@
       "files": [
         {
           "name": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
-          "url": "https://raw.githubusercontent.com/google/fonts/2eb0b48d5f760f62e286216f0859a8c540dbc1bd/ofl/commissioner/Commissioner%5BFLAR%2CVOLM%2Cslnt%2Cwght%5D.ttf"
+          "url": "https://raw.githubusercontent.com/google/fonts/3be84ecb1cb6f259e6766badc72d86fcb28f5232/ofl/commissioner/Commissioner%5BFLAR%2CVOLM%2Cslnt%2Cwght%5D.ttf"
         }
       ],
-      "licenseFile": "https://raw.githubusercontent.com/google/fonts/2eb0b48d5f760f62e286216f0859a8c540dbc1bd/ofl/commissioner/OFL.txt"
+      "licenseFile": "https://raw.githubusercontent.com/google/fonts/3be84ecb1cb6f259e6766badc72d86fcb28f5232/ofl/commissioner/OFL.txt"
     },
     {
       "slug": "cormorant",

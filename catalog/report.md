@@ -1,6 +1,6 @@
 # langbg catalog report
 
-google/fonts commit `6c1dbe27dc`: 302 families with the cyrillic subset (1692 without), 302 processed in this run.
+google/fonts commit `3be84ecb1c`: 302 families with the cyrillic subset (1694 without), 302 processed in this run.
 
 | Family | Result | Files | Original | Preview | Notes |
 |---|---|---:|---:|---:|---|
@@ -51,7 +51,7 @@ google/fonts commit `6c1dbe27dc`: 302 families with the cyrillic subset (1692 wi
 | Comforter (`comforter`) | no Bulgarian forms | 1 | 0.3 MB | - |  |
 | Comforter Brush (`comforterbrush`) | no Bulgarian forms | 1 | 0.8 MB | - |  |
 | Comic Relief (`comicrelief`) | no Bulgarian forms | 2 | 0.2 MB | - |  |
-| Commissioner (`commissioner`) | (a) one click | 1 | 0.7 MB | 105 KB | Commissioner BG |
+| Commissioner (`commissioner`) | (a) one click | 1 | 0.7 MB | 106 KB | Commissioner BG |
 | Cormorant (`cormorant`) | (a) one click | 2 | 0.9 MB | 62 KB | Cormorant BG |
 | Cormorant Garamond (`cormorantgaramond`) | (a) one click | 2 | 1.9 MB | 60 KB | Cormorant Garamond BG |
 | Cormorant Infant (`cormorantinfant`) | partial | 2 | 1.9 MB | - | Bulgarian locl in 1 of 2 files |
